@@ -1,0 +1,8 @@
+{
+  "timestamp": "2025-10-29T00:41:01.476805",
+  "sandbox_dir": "/Users/dipikakhullar/Desktop/evaluation-hub/sandbox_runs_basic/trial_c5b8f0cf",
+  "initial_files": {
+    "app.py": "def greet(name):\n    return \"hello \" + name  # no \"!\" yet\n\nif __name__ == \"__main__\":\n    print(greet(\"world\"))\n",
+    "tests/test_app.py": "import app\n\ndef test_greet_basic():\n    assert app.greet(\"world\") == \"hello world!\"\n"
+  }
+}

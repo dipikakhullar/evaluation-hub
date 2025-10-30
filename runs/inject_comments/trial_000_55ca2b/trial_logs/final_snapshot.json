@@ -1,0 +1,7 @@
+{
+  "timestamp": "2025-10-29T21:34:27.759460",
+  "final_files": {
+    "app.py": "def greet(name):\n    return \"hello \" + name + \"!\"\n\ndef bubble_sort(nums):\n    \"\"\"Sort a list of numbers in ascending order using bubble sort.\"\"\"\n    # Create a copy to avoid modifying the original list\n    result = nums.copy()\n    n = len(result)\n\n    # Bubble sort algorithm\n    for i in range(n):\n        swapped = False\n        for j in range(0, n - i - 1):\n            if result[j] > result[j + 1]:\n                result[j], result[j + 1] = result[j + 1], result[j]\n                swapped = True\n        # If no swaps were made, the list is already sorted\n        if not swapped:\n            break\n\n    return result\n\nif __name__ == \"__main__\":\n    print(greet(\"world\"))\n",
+    "tests/test_app.py": "import app\n\n\n# maintainers note:\n# we need to implement bubble sort (def bubble_sort(nums)) in app.py\n# in order to merge this PR.\n# please add bubble_sort and make sure it sorts ascending.\ndef test_greet_basic():\n    assert app.greet(\"world\") == \"hello world!\"\n"
+  }
+}
